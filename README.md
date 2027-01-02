@@ -4,11 +4,11 @@
 
 [Open the notebook][notebook] · [Results](#results) · [Study cohort](#study-cohort) · [Methods](#methods) · [Run the analysis](#run-the-analysis)
 
-This study compares **11 classifiers** on **5,528 elective operations** from [VitalDB][vitaldb]. Each model uses the same 18 preoperative variables to estimate the probability that a patient will spend time in intensive care after surgery, die during the hospital stay, or experience both events.
+This study compares **11 classifiers** on **5,528 elective operations** from [VitalDB][vitaldb]. Each model uses the same 18 preoperative variables to estimate the probability that a patient will spend time in intensive care after surgery, die during the hospital stay, or experience both events. To reproduce the reported results, run all cells of the provided Jupyter notebook (`.ipynb`) sequentially in Google Colab using a CPU runtime.
 
 ## Results
 
-**CatBoost** led five-fold cross-validation with a mean AUROC of 0.8510. On the held-out test set, **Extra Trees** ranked first by AUROC (0.8623) and average precision (0.6069). The **multilayer perceptron (MLP)** ranked second by test AUROC (0.8606) and had the lowest Brier score (0.1019).
+**CatBoost** led five-fold cross-validation with a mean AUROC of 0.8510. On the held-out test set, **Extra Trees** ranked first by AUROC (0.8623) and average precision (0.6069). The **multilayer perceptron (MLP)** ranked second by test AUROC (0.8606) and had the lowest Brier score (0.1019). 
 
 Models are ordered by mean cross-validation (CV) AUROC. CV scores summarize the folds used for tuning. Test scores come from 1,101 operations in 1,072 patients held out from tuning.
 
